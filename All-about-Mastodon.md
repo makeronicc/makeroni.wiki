@@ -4,6 +4,8 @@ Notes from  talk at Makeroni Live, Nov 20 2022 (Thank you for attending my 1 hou
 
 ## What is it (who / where / why)
 
+- Start from https://joinmastodon.org
+
 ## How does it work
 
 - Posts / Toots (length etc)
