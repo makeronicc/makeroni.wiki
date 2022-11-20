@@ -1,4 +1,4 @@
-# Welcome to the Makeroni wiki!
+# Welcome to the makeroni app project wiki!
 
 ## Project objectives
 
