@@ -26,6 +26,7 @@ Notes from  talk at Makeroni Live, Nov 20 2022 (Thank you for attending my 1 hou
 
 - instances
   - addresses
+  - how content shows up https://twit.social/@Manny/109376243230670130
   - policies
   - ownership / support / sponsorship
 - ActivityPub & WebFinger
