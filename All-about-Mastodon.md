@@ -46,6 +46,7 @@ Notes from  talk at Makeroni Live, Nov 20 2022 (Thank you for attending my 1 hou
 - advanced web view
 - official apps
 - other apps (PWA and mobile/desktop)
+  - https://macaw.social/@whatanerd@todon.eu/109376658284601107 
 - API
 
 #### Reference links
